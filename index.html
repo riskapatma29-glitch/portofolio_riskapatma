@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riska Patmawati | Digital Marketing Specialist</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        pastelPink: {
+                            light: '#FFF1F2',
+                            DEFAULT: '#FCE7F3',
+                            accent: '#F472B6',
+                            dark: '#DB2777'
+                        },
+                        softYellow: {
+                            light: '#FEFCE8',
+                            DEFAULT: '#FEF9C3',
+                            accent: '#FACC15',
+                            dark: '#CA8A04'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-[#FAFAFA] text-slate-800 font-sans antialiased selection:bg-pastelPink selection:text-pastelPink-dark">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 w-full z-50 glass-nav border-b border-pink-100">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-tight text-slate-900 flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-pastelPink-accent inline-block"></span>
+                Riska<span class="text-pastelPink-dark">.</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-pastelPink-dark transition-colors">Tentang</a>
+                <a href="#experience" class="hover:text-pastelPink-dark transition-colors">Pengalaman</a>
+                <a href="#skills" class="hover:text-pastelPink-dark transition-colors">Keahlian</a>
+                <a href="#education" class="hover:text-pastelPink-dark transition-colors">Pendidikan</a>
+            </nav>
+
+            <a href="#contact" class="hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-slate-900 text-white text-sm font-medium hover:bg-pastelPink-dark transition-all shadow-sm">
+                Hubungi Saya
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden p-2 text-slate-600 hover:text-slate-900">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-pink-100 px-6 py-4 space-y-3">
+            <a href="#about" class="block text-sm font-medium text-slate-600 hover:text-pastelPink-dark">Tentang</a>
+            <a href="#experience" class="block text-sm font-medium text-slate-600 hover:text-pastelPink-dark">Pengalaman</a>
+            <a href="#skills" class="block text-sm font-medium text-slate-600 hover:text-pastelPink-dark">Keahlian</a>
+            <a href="#education" class="block text-sm font-medium text-slate-600 hover:text-pastelPink-dark">Pendidikan</a>
+            <a href="#contact" class="block text-sm font-semibold text-pastelPink-dark pt-2">Hubungi Saya &rarr;</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
+        <!-- Decorative Pastel Blobs -->
+        <div class="absolute top-20 -left-20 w-72 h-72 bg-pastelPink rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-pulse"></div>
+        <div class="absolute top-32 -right-20 w-80 h-80 bg-softYellow rounded-full mix-blend-multiply filter blur-3xl opacity-80"></div>
+
+        <div class="max-w-6xl mx-auto px-6 relative z-10">
+            <div class="grid md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-7 space-y-6">
+                    <!-- Tagline Pill -->
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-softYellow border border-yellow-200 text-slate-700 text-xs sm:text-sm font-medium shadow-xs">
+                        <i data-lucide="sparkles" class="w-4 h-4 text-softYellow-dark"></i>
+                        <span>A journey of Knowledge, Care &amp; Impact</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-900 tracking-tight leading-[1.15]">
+                        Halo, Saya <br>
+                        <span class="font-serif italic text-pastelPink-dark">Riska Patmawati</span>
+                    </h1>
+
+                    <p class="text-lg sm:text-xl font-medium text-slate-700">
+                        Digital Marketing Specialist
+                    </p>
+
+                    <p class="text-slate-600 leading-relaxed max-w-xl">
+                        Profesional Digital Marketing yang kreatif dan berorientasi pada hasil, berpengalaman dalam manajemen media sosial, pembuatan konten, kampanye digital, serta analisis performa pemasaran untuk mendorong pertumbuhan bisnis.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#contact" class="px-6 py-3.5 rounded-full bg-pastelPink-dark text-white font-medium text-sm hover:bg-pink-700 transition-all shadow-md shadow-pink-200 flex items-center gap-2">
+                            <span>Mulai Kolaborasi</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#experience" class="px-6 py-3.5 rounded-full bg-white border border-slate-200 text-slate-700 font-medium text-sm hover:bg-softYellow-light hover:border-yellow-300 transition-all">
+                            Lihat Pengalaman
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Profile Card / Visual -->
+                <div class="md:col-span-5 flex justify-center">
+                    <div class="relative w-72 sm:w-80">
+                        <!-- Offset Background Card -->
+                        <div class="absolute inset-0 bg-gradient-to-tr from-pastelPink to-softYellow rounded-3xl transform rotate-6 scale-105"></div>
+                        <!-- Main Card -->
+                        <div class="relative bg-white p-4 rounded-3xl shadow-sm border border-pink-100">
+                            <div class="aspect-[4/5] rounded-2xl bg-pastelPink-light overflow-hidden flex items-center justify-center relative">
+                                <!-- Ganti src di bawah ini dengan foto profil Riska -->
+                                <img src="https://ui-avatars.com/api/?name=Riska+Patmawati&background=FCE7F3&color=DB2777&size=512&font-size=0.33" 
+                                     alt="Riska Patmawati" 
+                                     class="w-full h-full object-cover">
+                            </div>
+                            <div class="mt-4 flex items-center justify-between px-1">
+                                <div>
+                                    <p class="text-xs text-slate-400 font-medium">Fokus Utama</p>
+                                    <p class="text-sm font-semibold text-slate-800">Content &amp; Digital Ads</p>
+                                </div>
+                                <span class="px-3 py-1 rounded-full bg-softYellow text-softYellow-dark text-xs font-semibold">
+                                    Available
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Languages Strip -->
+    <section id="about" class="py-12 bg-white border-y border-slate-100">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8 items-center">
+                <div class="md:col-span-2">
+                    <h2 class="text-sm font-bold uppercase tracking-wider text-pastelPink-dark mb-2">Tentang Saya</h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        Menggabungkan latar belakang teknis dari <span class="font-semibold text-slate-800">Rekayasa Perangkat Lunak (RPL)</span> dengan kepekaan kreatif di bidang pemasaran digital. Terampil merancang konten visual yang menarik, menulis copywriting persuasif, serta mengoptimalkan kampanye iklan berbayar berbasis data.
+                    </p>
+                </div>
+                <div class="bg-softYellow-light p-6 rounded-2xl border border-yellow-200/70">
+                    <h3 class="text-sm font-bold text-slate-800 mb-3 flex items-center gap-2">
+                        <i data-lucide="globe" class="w-4 h-4 text-softYellow-dark"></i>
+                        Kemampuan Bahasa
+                    </h3>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-700 font-medium">Bahasa Indonesia</span>
+                            <span class="px-2.5 py-0.5 rounded-full bg-white text-xs font-semibold text-slate-600 border border-yellow-200">Fluent</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-700 font-medium">Bahasa Inggris</span>
+                            <span class="px-2.5 py-0.5 rounded-full bg-white text-xs font-semibold text-slate-600 border border-yellow-200">Fluent</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="max-w-2xl mb-12">
+                <span class="text-xs font-bold uppercase tracking-wider text-pastelPink-dark bg-pastelPink-light px-3 py-1 rounded-full">Pengalaman</span>
+                <h2 class="text-3xl font-bold text-slate-900 mt-3">Perjalanan &amp; Kontribusi Digital</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-100 shadow-xs hover:border-pastelPink transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-pastelPink-light text-pastelPink-dark flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                        <i data-lucide="share-2" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Social Media &amp; Campaign Management</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Mengelola perencanaan, penjadwalan, dan distribusi konten media sosial serta menjalankan kampanye pemasaran digital secara terstruktur.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-100 shadow-xs hover:border-yellow-300 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-softYellow-light text-softYellow-dark flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                        <i data-lucide="sparkles" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Engaging Content Creation</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Merancang dan memproduksi konten kreatif yang relevan untuk meningkatkan kesadaran merek (brand awareness) serta interaksi audiens.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-100 shadow-xs hover:border-yellow-300 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-softYellow-light text-softYellow-dark flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                        <i data-lucide="bar-chart-3" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Campaign Monitoring &amp; Data Analysis</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Memantau performa kampanye secara berkala dan menganalisis data metrik pemasaran untuk menyusun strategi optimasi berikutnya.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white p-7 rounded-2xl border border-slate-100 shadow-xs hover:border-pastelPink transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-pastelPink-light text-pastelPink-dark flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                        <i data-lucide="megaphone" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Paid Advertising (Meta &amp; Google Ads)</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Membantu pengelolaan kampanye iklan berbayar di platform Meta Ads dan Google Ads untuk menjangkau target audiens secara efektif.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Education Grid -->
+    <section class="py-20 bg-gradient-to-b from-pastelPink-light/40 via-softYellow-light/40 to-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid lg:grid-cols-12 gap-12">
+                
+                <!-- Skills Column -->
+                <div id="skills" class="lg:col-span-6">
+                    <span class="text-xs font-bold uppercase tracking-wider text-softYellow-dark bg-softYellow px-3 py-1 rounded-full">Kompetensi</span>
+                    <h2 class="text-3xl font-bold text-slate-900 mt-3 mb-6">Keahlian Utama</h2>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        <div class="flex items-center gap-3 p-4 bg-white rounded-xl border border-pink-100 shadow-2xs">
+                            <span class="w-2.5 h-2.5 rounded-full bg-pastelPink-accent"></span>
+                            <span class="font-medium text-slate-800 text-sm">Digital Marketing</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-white rounded-xl border border-yellow-200 shadow-2xs">
+                            <span class="w-2.5 h-2.5 rounded-full bg-softYellow-accent"></span>
+                            <span class="font-medium text-slate-800 text-sm">Social Media Management</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-white rounded-xl border border-yellow-200 shadow-2xs">
+                            <span class="w-2.5 h-2.5 rounded-full bg-softYellow-accent"></span>
+                            <span class="font-medium text-slate-800 text-sm">Content Creation</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-white rounded-xl border border-pink-100 shadow-2xs">
+                            <span class="w-2.5 h-2.5 rounded-full bg-pastelPink-accent"></span>
+                            <span class="font-medium text-slate-800 text-sm">Copywriting</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-white rounded-xl border border-pink-100 shadow-2xs">
+                            <span class="w-2.5 h-2.5 rounded-full bg-pastelPink-accent"></span>
+                            <span class="font-medium text-slate-800 text-sm">Canva &amp; CapCut</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-white rounded-xl border border-yellow-200 shadow-2xs">
+                            <span class="w-2.5 h-2.5 rounded-full bg-softYellow-accent"></span>
+                            <span class="font-medium text-slate-800 text-sm">Marketing Analytics</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education Timeline Column -->
+                <div id="education" class="lg:col-span-6">
+                    <span class="text-xs font-bold uppercase tracking-wider text-pastelPink-dark bg-pastelPink-light px-3 py-1 rounded-full">Latar Belakang</span>
+                    <h2 class="text-3xl font-bold text-slate-900 mt-3 mb-6">Pendidikan</h2>
+
+                    <div class="relative pl-6 border-l-2 border-pink-200 space-y-6">
+                        <!-- Edu 1 -->
+                        <div class="relative">
+                            <span class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-pastelPink-dark border-4 border-white"></span>
+                            <div class="bg-white p-5 rounded-2xl border border-pink-100 shadow-2xs">
+                                <span class="text-xs font-semibold text-pastelPink-dark bg-pastelPink-light px-2.5 py-0.5 rounded-md">2025 - 2027</span>
+                                <h3 class="text-base font-bold text-slate-900 mt-2">SMK Negeri 2 Cipatujah</h3>
+                                <p class="text-sm text-slate-600 mt-0.5">Jurusan Rekayasa Perangkat Lunak (RPL)</p>
+                            </div>
+                        </div>
+
+                        <!-- Edu 2 -->
+                        <div class="relative">
+                            <span class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-softYellow-accent border-4 border-white"></span>
+                            <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-2xs">
+                                <span class="text-xs font-semibold text-softYellow-dark bg-softYellow-light px-2.5 py-0.5 rounded-md">2022 - 2025</span>
+                                <h3 class="text-base font-bold text-slate-900 mt-2">MTs Negeri 12 Tasikmalaya</h3>
+                            </div>
+                        </div>
+
+                        <!-- Edu 3 -->
+                        <div class="relative">
+                            <span class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-slate-300 border-4 border-white"></span>
+                            <div class="bg-white p-5 rounded-2xl border border-slate-100 shadow-2xs">
+                                <span class="text-xs font-semibold text-slate-500 bg-slate-100 px-2.5 py-0.5 rounded-md">2017 - 2022</span>
+                                <h3 class="text-base font-bold text-slate-900 mt-2">SD Negeri Pantilaksana</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="rounded-3xl bg-gradient-to-r from-pastelPink-light via-white to-softYellow-light border border-pink-100 p-8 sm:p-12 text-center shadow-xs">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-white text-pastelPink-dark text-xs font-bold tracking-wide uppercase border border-pink-100 mb-4">
+                    Mari Terhubung
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">
+                    Siap Mengembangkan Brand Anda?
+                </h2>
+                <p class="text-slate-600 max-w-lg mx-auto mb-8 text-sm sm:text-base">
+                    Tertarik berdiskusi mengenai strategi media sosial, pembuatan konten kreatif, atau kampanye iklan digital? Silakan hubungi saya langsung melalui kontak di bawah ini.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="mailto:riskafatmawati1333@gmail.com" 
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 py-3.5 rounded-full bg-slate-900 text-white text-sm font-medium hover:bg-pastelPink-dark transition-all">
+                        <i data-lucide="mail" class="w-4 h-4"></i>
+                        <span>riskafatmawati1333@gmail.com</span>
+                    </a>
+
+                    <a href="https://wa.me/6282262929419" target="_blank" rel="noopener noreferrer"
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 py-3.5 rounded-full bg-white text-slate-800 border border-slate-200 text-sm font-medium hover:bg-softYellow hover:border-yellow-300 transition-all">
+                        <i data-lucide="phone" class="w-4 h-4 text-pastelPink-dark"></i>
+                        <span>0822-6292-9419</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-100 text-center text-sm text-slate-500">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 Riska Patmawati. All rights reserved.</p>
+            <p class="text-xs text-slate-400 italic font-serif">A journey of Knowledge, Care &amp; Impact</p>
+        </div>
+    </footer>
+
+    <!-- Initialize Icons & Mobile Menu Script -->
+    <script>
+        lucide.createIcons();
+
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
